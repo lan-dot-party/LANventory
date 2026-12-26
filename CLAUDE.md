@@ -78,7 +78,7 @@ golangci-lint run                   # v2.15.0, as in CI (config: .golangci.yml)
 python3 -I tools/e2e/<script>.py <base-url> <user> <password> <screenshot-dir>   # see docs/testing.md
 ```
 
-`go.mod` names the Go version (`go 1.26.0`) and toolchain (`go1.26.11`); an older installed Go
+`go.mod` names the Go version (`go 1.26.0`) and toolchain (`go1.26.12`); an older installed Go
 downloads that toolchain automatically. Do not set `GOTOOLCHAIN=local` with an older Go. When
 updating dependencies, keep `go 1.26.x`: refuse module versions that need a newer Go (`go get`
 reports "requires go >= …"). The race detector needs a C compiler and runs in CI only.
