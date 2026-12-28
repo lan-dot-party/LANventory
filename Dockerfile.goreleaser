@@ -1,6 +1,6 @@
 # LANventory image for GoReleaser (dockers_v2): the pre-built binary of each
 # platform lies in $TARGETPLATFORM/ of the build context.
-FROM alpine:3.24
+FROM alpine:3.25
 
 ARG TARGETPLATFORM
 
