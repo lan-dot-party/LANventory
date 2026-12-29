@@ -13,7 +13,7 @@ then update this file, `architecture.md` and the changelog (see [CLAUDE.md](../C
 
 ## Current status
 
-_Last updated: 2026-11-16_
+_Last updated: 2026-12-29_
 
 | Phase | State |
 |---|---|
@@ -27,7 +27,7 @@ _Last updated: 2026-11-16_
 
 **Done:** 0.1–0.5, 1.1–1.5, 2.1–2.8, 3.1–3.6, 4.1–4.5, 5.1–5.4, 6.1–6.9.
 
-**Released:** v0.1.0 (2026-11-16).
+**Released:** v0.1.0 (2026-11-16), v0.2.0 (2026-11-24: Docker Compose examples, small fixes).
 
 **Next:** items from [Later](#later).
 

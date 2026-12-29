@@ -11,15 +11,21 @@ uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Build with Go 1.26.12 (was 1.26.11), which fixes five vulnerabilities in the standard library
   (`net/http`, `mime/multipart`), and update the Go modules.
 
+### Changed
+
+- Container image based on Alpine 3.25 (was 3.24).
+
+## [0.2.0] - 2026-11-24
+
 ### Added
 
 - Docker Compose examples: `compose.yaml` (data in a named volume) and `compose.bind.yaml`
   (data in `./data`, owned by UID 100 / GID 101), documented in `docs/installation.md` and
   tested in CI (`.github/workflows/compose.yml`).
 
-### Changed
+### Fixed
 
-- Container image based on Alpine 3.25 (was 3.24).
+- Page numbers in the lists are parsed with a limit of 32 bits (reported by CodeQL).
 
 ## [0.1.0] - 2026-11-16
 
@@ -151,5 +157,6 @@ First release. Built with Go 1.26.
 - Numbers are shown with a decimal comma in the German UI (asset detail, history); dates are
   shown as `DD.MM.YYYY` in German on the inspection pages and the asset detail.
 
-[Unreleased]: https://github.com/lan-dot-party/LANventory/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/lan-dot-party/LANventory/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/lan-dot-party/LANventory/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/lan-dot-party/LANventory/releases/tag/v0.1.0
