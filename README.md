@@ -7,8 +7,10 @@ LANventory tracks your equipment (assets) with inventory number, category, name 
 number, lets you define the fields each category needs, and keeps the records of the periodic
 inspections that German law requires for electrical equipment.
 
-> Status: release v0.1.0 in preparation, see [docs/ROADMAP.md](docs/ROADMAP.md) and the
-> [changelog](CHANGELOG.md).
+> Status: in active development. Versions: [releases](https://github.com/lan-dot-party/LANventory/releases);
+> what changed: [CHANGELOG.md](CHANGELOG.md); next steps: [docs/ROADMAP.md](docs/ROADMAP.md).
+
+![The overview: number of assets, overdue and due DGUV V3 inspections, assets by status and category](docs/images/dashboard.png)
 
 ## What it does
 
@@ -34,6 +36,21 @@ inspections that German law requires for electrical equipment.
 - **Easy to run.** One static binary, SQLite, German and English web UI (language and light/dark
   theme per user), packages for Debian/Ubuntu, Fedora/RHEL, Arch and Alpine, and a Docker image.
   Works behind a reverse proxy on a single domain and port.
+
+### Assets
+
+The list with search and filters, and the page of one asset with the fields of its category, its
+inspections and its change history:
+
+![The asset list with inventory number, name, category, location and status](docs/images/assets.png)
+
+![A power strip: details, category fields, DGUV V3 state and history](docs/images/asset.png)
+
+### Due inspections
+
+What is overdue, due within 30 days or never inspected:
+
+![The list of due inspections with a link to record each one](docs/images/due.png)
 
 ## Install
 
